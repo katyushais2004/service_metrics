@@ -1,0 +1,18 @@
+{
+  "period": 1000,
+  "services": ["postgresql", "nginx"],
+  "param": ["cpu", "mb", "status","pid", "bin", "time_start", "processes_count"],
+  "connection_string": {
+    "host": "127.0.0.1",
+    "port": 5432,
+    "dbname": "root",
+    "user": "root",
+    "password": "NewSecurePass123"
+  },
+  "log": {
+    "path": "/tmp/metrics_service.log",
+    "level": "info",
+    "max_size": 1048576,
+    "max_files": 5
+  }
+}

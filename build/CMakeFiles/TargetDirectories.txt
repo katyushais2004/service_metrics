@@ -1,0 +1,3 @@
+/home/katyusha21/Рабочий стол/service_metric/build/CMakeFiles/service_metric.dir
+/home/katyusha21/Рабочий стол/service_metric/build/CMakeFiles/edit_cache.dir
+/home/katyusha21/Рабочий стол/service_metric/build/CMakeFiles/rebuild_cache.dir
